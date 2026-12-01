@@ -2516,17 +2516,240 @@
       "rows": 136,
       "source": "cfbd"
     },
+    "regular-week-13/drives.json": {
+      "bytes": 873044,
+      "endpoint": "/drives",
+      "fetchedAt": "2026-12-01T01:57:18.338Z",
+      "params": {
+        "classification": "fbs",
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 1585,
+      "source": "cfbd"
+    },
+    "regular-week-13/elo.json": {
+      "bytes": 9541,
+      "endpoint": "/ratings/elo",
+      "fetchedAt": "2026-12-01T01:57:19.017Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 138,
+      "source": "cfbd"
+    },
+    "regular-week-13/fpi-cfbd.json": {
+      "bytes": 42720,
+      "endpoint": "/ratings/fpi",
+      "fetchedAt": "2026-12-01T01:57:21.508Z",
+      "note": "Current ratings as of fetch time; CFBD has no per-week history for this endpoint.",
+      "rows": 138,
+      "source": "cfbd"
+    },
+    "regular-week-13/fpi-espn.json": {
+      "bytes": 125424,
+      "endpoint": "/seasons/2026/types/2/weeks/13/powerindex",
+      "fetchedAt": "2026-12-01T01:57:20.816Z",
+      "rows": 138,
+      "source": "espn",
+      "unmatchedTeamIds": []
+    },
+    "regular-week-13/lines.json": {
+      "bytes": 51149,
+      "endpoint": "/lines",
+      "fetchedAt": "2026-12-01T01:57:19.720Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 78,
+      "source": "cfbd"
+    },
+    "regular-week-13/player-box.json.gz": {
+      "bytes": 1938082,
+      "endpoint": "/games/players",
+      "fetchedAt": "2026-12-01T01:56:46.199Z",
+      "params": {
+        "classification": "fbs",
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 69,
+      "source": "cfbd"
+    },
+    "regular-week-13/player-passing.json": {
+      "bytes": 959543,
+      "endpoint": "/passing/players/games",
+      "fetchedAt": "2026-12-01T01:57:16.700Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 206,
+      "source": "cfbd"
+    },
+    "regular-week-13/player-ppa-games.json": {
+      "bytes": 339645,
+      "endpoint": "/ppa/players/games",
+      "fetchedAt": "2026-12-01T01:56:49.073Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 1700,
+      "source": "cfbd"
+    },
+    "regular-week-13/player-rushing.json.gz": {
+      "bytes": 1199985,
+      "endpoint": "/rushing/players/games",
+      "fetchedAt": "2026-12-01T01:57:17.702Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 685,
+      "source": "cfbd"
+    },
+    "regular-week-13/player-success-games.json": {
+      "bytes": 238051,
+      "endpoint": "/stats/player/success/game",
+      "fetchedAt": "2026-12-01T01:57:03.243Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 807,
+      "source": "cfbd"
+    },
+    "regular-week-13/pregame-wp.json": {
+      "bytes": 12139,
+      "endpoint": "/metrics/wp/pregame",
+      "fetchedAt": "2026-12-01T01:57:20.193Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 78,
+      "source": "cfbd"
+    },
+    "regular-week-13/sp.json": {
+      "bytes": 72267,
+      "endpoint": "/ratings/sp",
+      "fetchedAt": "2026-12-01T01:57:21.140Z",
+      "note": "Current ratings as of fetch time; CFBD has no per-week history for this endpoint.",
+      "rows": 139,
+      "source": "cfbd"
+    },
+    "regular-week-13/srs-expanded.json": {
+      "bytes": 33307,
+      "endpoint": "/ratings/srs/expanded",
+      "fetchedAt": "2026-12-01T01:57:22.193Z",
+      "note": "Current ratings as of fetch time; CFBD has no per-week history for this endpoint.",
+      "rows": 266,
+      "source": "cfbd"
+    },
+    "regular-week-13/srs.json": {
+      "bytes": 27383,
+      "endpoint": "/ratings/srs",
+      "fetchedAt": "2026-12-01T01:57:21.834Z",
+      "note": "Current ratings as of fetch time; CFBD has no per-week history for this endpoint.",
+      "rows": 268,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-advanced.json": {
+      "bytes": 291669,
+      "endpoint": "/stats/game/advanced",
+      "fetchedAt": "2026-12-01T01:56:47.426Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 158,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-box.json": {
+      "bytes": 192697,
+      "endpoint": "/games/teams",
+      "fetchedAt": "2026-12-01T01:56:43.734Z",
+      "params": {
+        "classification": "fbs",
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 69,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-havoc.json": {
+      "bytes": 87079,
+      "endpoint": "/stats/game/havoc",
+      "fetchedAt": "2026-12-01T01:56:47.795Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 158,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-passing.json.gz": {
+      "bytes": 1262427,
+      "endpoint": "/passing/teams/games",
+      "fetchedAt": "2026-12-01T01:57:14.002Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 138,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-ppa-games.json": {
+      "bytes": 49200,
+      "endpoint": "/ppa/games",
+      "fetchedAt": "2026-12-01T01:56:48.554Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 138,
+      "source": "cfbd"
+    },
+    "regular-week-13/team-rushing.json": {
+      "bytes": 488517,
+      "endpoint": "/rushing/teams/games",
+      "fetchedAt": "2026-12-01T01:57:15.438Z",
+      "params": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "rows": 138,
+      "source": "cfbd"
+    },
     "season/calendar.json": {
       "bytes": 3386,
       "endpoint": "/calendar",
-      "fetchedAt": "2026-11-23T23:50:22.377Z",
+      "fetchedAt": "2026-12-01T01:55:40.573Z",
       "rows": 16,
       "source": "cfbd"
     },
     "season/coaches.json": {
-      "bytes": 46763,
+      "bytes": 46765,
       "endpoint": "/coaches",
-      "fetchedAt": "2026-11-23T23:51:39.136Z",
+      "fetchedAt": "2026-12-01T01:56:43.287Z",
       "params": {
         "year": 2026
       },
@@ -2534,9 +2757,9 @@
       "source": "cfbd"
     },
     "season/conference-sp.json": {
-      "bytes": 5394,
+      "bytes": 5393,
       "endpoint": "/ratings/sp/conferences",
-      "fetchedAt": "2026-11-23T23:51:32.705Z",
+      "fetchedAt": "2026-12-01T01:56:34.217Z",
       "params": {
         "year": 2026
       },
@@ -2544,74 +2767,74 @@
       "source": "cfbd"
     },
     "season/games.json": {
-      "bytes": 696846,
+      "bytes": 705475,
       "endpoint": "/games",
-      "fetchedAt": "2026-11-23T23:50:22.992Z",
+      "fetchedAt": "2026-12-01T01:55:41.155Z",
       "params": {
         "classification": "fbs",
         "seasonType": "regular",
         "year": 2026
       },
-      "rows": 895,
+      "rows": 902,
       "source": "cfbd"
     },
     "season/player-ppa-season.json.gz": {
-      "bytes": 2291467,
+      "bytes": 2309287,
       "endpoint": "/ppa/players/season",
-      "fetchedAt": "2026-11-23T23:51:14.320Z",
+      "fetchedAt": "2026-12-01T01:56:13.240Z",
       "params": {
         "year": 2026
       },
-      "rows": 5597,
+      "rows": 5639,
       "source": "cfbd"
     },
     "season/player-season-stats.json.gz": {
-      "bytes": 28446479,
+      "bytes": 28885864,
       "endpoint": "/stats/player/season",
-      "fetchedAt": "2026-11-23T23:51:11.646Z",
+      "fetchedAt": "2026-12-01T01:56:06.747Z",
       "params": {
         "seasonType": "regular",
         "year": 2026
       },
-      "rows": 163444,
+      "rows": 165959,
       "source": "cfbd"
     },
     "season/player-success-season.json": {
-      "bytes": 782503,
+      "bytes": 794520,
       "endpoint": "/stats/player/success",
-      "fetchedAt": "2026-11-23T23:51:30.529Z",
+      "fetchedAt": "2026-12-01T01:56:30.447Z",
       "params": {
         "seasonType": "regular",
         "year": 2026
       },
-      "rows": 3541,
+      "rows": 3595,
       "source": "cfbd"
     },
     "season/player-usage.json.gz": {
-      "bytes": 1426800,
+      "bytes": 1437795,
       "endpoint": "/player/usage",
-      "fetchedAt": "2026-11-23T23:51:31.834Z",
+      "fetchedAt": "2026-12-01T01:56:33.147Z",
       "params": {
         "year": 2026
       },
-      "rows": 5597,
+      "rows": 5639,
       "source": "cfbd"
     },
     "season/polls.json": {
-      "bytes": 176584,
+      "bytes": 184133,
       "endpoint": "/rankings",
-      "fetchedAt": "2026-11-23T23:50:23.394Z",
+      "fetchedAt": "2026-12-01T01:55:41.542Z",
       "params": {
         "seasonType": "regular",
         "year": 2026
       },
-      "rows": 13,
+      "rows": 14,
       "source": "cfbd"
     },
     "season/ratings-core.json": {
-      "bytes": 29693,
+      "bytes": 29710,
       "endpoint": "/ratings/core",
-      "fetchedAt": "2026-11-23T23:51:33.061Z",
+      "fetchedAt": "2026-12-01T01:56:34.582Z",
       "params": {
         "year": 2026
       },
@@ -2619,19 +2842,19 @@
       "source": "cfbd"
     },
     "season/records.json": {
-      "bytes": 358019,
+      "bytes": 356412,
       "endpoint": "/records",
-      "fetchedAt": "2026-11-23T23:50:23.944Z",
+      "fetchedAt": "2026-12-01T01:55:42.308Z",
       "params": {
         "year": 2026
       },
-      "rows": 682,
+      "rows": 679,
       "source": "cfbd"
     },
     "season/recruiting-teams.json": {
       "bytes": 13280,
       "endpoint": "/recruiting/teams",
-      "fetchedAt": "2026-11-23T23:51:33.909Z",
+      "fetchedAt": "2026-12-01T01:56:35.590Z",
       "params": {
         "year": 2026
       },
@@ -2641,7 +2864,7 @@
     "season/recruits.json.gz": {
       "bytes": 1469539,
       "endpoint": "/recruiting/players",
-      "fetchedAt": "2026-11-23T23:51:35.199Z",
+      "fetchedAt": "2026-12-01T01:56:37.529Z",
       "params": {
         "year": 2026
       },
@@ -2651,7 +2874,7 @@
     "season/returning-production.json": {
       "bytes": 43892,
       "endpoint": "/player/returning",
-      "fetchedAt": "2026-11-23T23:51:35.916Z",
+      "fetchedAt": "2026-12-01T01:56:40.250Z",
       "params": {
         "year": 2026
       },
@@ -2659,19 +2882,19 @@
       "source": "cfbd"
     },
     "season/roster.json.gz": {
-      "bytes": 9389153,
+      "bytes": 9393665,
       "endpoint": "/roster",
-      "fetchedAt": "2026-11-23T23:51:38.739Z",
+      "fetchedAt": "2026-12-01T01:56:42.942Z",
       "params": {
         "year": 2026
       },
-      "rows": 31599,
+      "rows": 31615,
       "source": "cfbd"
     },
     "season/talent.json": {
       "bytes": 6832,
       "endpoint": "/talent",
-      "fetchedAt": "2026-11-23T23:51:35.546Z",
+      "fetchedAt": "2026-12-01T01:56:38.940Z",
       "params": {
         "year": 2026
       },
@@ -2679,9 +2902,9 @@
       "source": "cfbd"
     },
     "season/team-ats.json": {
-      "bytes": 37370,
+      "bytes": 37364,
       "endpoint": "/teams/ats",
-      "fetchedAt": "2026-11-23T23:51:32.327Z",
+      "fetchedAt": "2026-12-01T01:56:33.617Z",
       "params": {
         "year": 2026
       },
@@ -2689,9 +2912,9 @@
       "source": "cfbd"
     },
     "season/team-ppa.json": {
-      "bytes": 54818,
+      "bytes": 54840,
       "endpoint": "/ppa/teams",
-      "fetchedAt": "2026-11-23T23:51:12.939Z",
+      "fetchedAt": "2026-12-01T01:56:11.458Z",
       "params": {
         "year": 2026
       },
@@ -2699,9 +2922,9 @@
       "source": "cfbd"
     },
     "season/team-season-advanced.json": {
-      "bytes": 341586,
+      "bytes": 341989,
       "endpoint": "/stats/season/advanced",
-      "fetchedAt": "2026-11-23T23:50:42.027Z",
+      "fetchedAt": "2026-12-01T01:55:53.426Z",
       "params": {
         "year": 2026
       },
@@ -2709,9 +2932,9 @@
       "source": "cfbd"
     },
     "season/team-season-stats.json": {
-      "bytes": 923258,
+      "bytes": 923498,
       "endpoint": "/stats/season",
-      "fetchedAt": "2026-11-23T23:50:29.671Z",
+      "fetchedAt": "2026-12-01T01:55:43.938Z",
       "params": {
         "year": 2026
       },
@@ -2721,14 +2944,14 @@
     "season/teams-fbs.json": {
       "bytes": 202966,
       "endpoint": "/teams/fbs",
-      "fetchedAt": "2026-11-23T23:50:22.376Z",
+      "fetchedAt": "2026-12-01T01:55:40.572Z",
       "rows": 138,
       "source": "cfbd"
     },
     "season/transfer-portal.json": {
       "bytes": 956548,
       "endpoint": "/player/portal",
-      "fetchedAt": "2026-11-23T23:51:36.533Z",
+      "fetchedAt": "2026-12-01T01:56:40.771Z",
       "params": {
         "year": 2026
       },
@@ -2755,7 +2978,7 @@
       "reason": "HTTP 401 (needs a CFBD Patreon tier)"
     },
     {
-      "label": "regular-week-12/weather",
+      "label": "regular-week-13/weather",
       "reason": "HTTP 401 (needs a CFBD Patreon tier)"
     }
   ],
@@ -2840,6 +3063,17 @@
       "skipped": 5,
       "weeks": [
         12
+      ]
+    },
+    {
+      "at": "2026-12-01T01:55:39.562Z",
+      "cfbdCalls": 46,
+      "failures": 0,
+      "seasonFiles": true,
+      "seasonType": "regular",
+      "skipped": 5,
+      "weeks": [
+        13
       ]
     }
   ]
